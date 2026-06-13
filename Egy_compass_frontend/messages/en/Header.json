@@ -1,0 +1,14 @@
+{
+  "admin_overview": "Admin Overview",
+  "access_level": "{level} Access",
+  "curator_admin": "System Admin",
+  "switch_language": "Switch Language",
+  "toggle_theme": "Toggle Theme",
+  "notifications": "Notifications",
+  "open_menu": "Open Sidebar Menu",
+  "LocaleModal": {
+    "protocol": "Protocol",
+    "linguistic_lens": "Linguistic Lens",
+    "sync_active": "Language Synchronization Active"
+  }
+}

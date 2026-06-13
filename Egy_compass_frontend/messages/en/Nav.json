@@ -1,0 +1,19 @@
+{
+  "dashboard": "Dashboard",
+  "analytics": "Analytics",
+  "bookings": "Bookings",
+  "itineraries": "Itineraries",
+  "landmarks": "Landmarks",
+  "guides": "Guides",
+  "users": "Users",
+  "reviews": "Reviews",
+  "settings": "Settings",
+  "profile": "My Profile",
+  "logout": "Logout",
+  "session_expired": "Session expired, please login again.",
+  "the_curator": "Admin Profile",
+  "heritage_mgmt": "System Management",
+  "switch_to_guide": "Switch to Guide",
+  "support": "Support",
+  "loading": "Loading..."
+}

@@ -1,0 +1,17 @@
+{
+  "not_found_title": "٤٠٤ - الصفحة غير موجودة",
+  "not_found_subtitle": "يبدو أن هذه الصفحة غير موجودة أو تم نقلها. دعنا نساعدك في العودة.",
+  "return_dashboard": "العودة للوحة التحكم",
+  "cards": {
+    "last_known_title": "آخر زيارة",
+    "last_known_val": "لوحة التحكم",
+    "relic_status_title": "الحالة",
+    "relic_status_val": "صفحة مفقودة",
+    "recovery_title": "اقتراح",
+    "recovery_val": "تحقق من الرابط أو عد للخلف"
+  },
+  "something_wrong": "حدث خطأ ما",
+  "unexpected_error": "حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى لاحقاً.",
+  "try_again": "حاول مرة أخرى",
+  "return_home": "العودة للرئيسية"
+}

@@ -1,0 +1,31 @@
+{
+  "widget": {
+    "title": "Tut",
+    "subtitle": "Assistant de Voyage en Égypte",
+    "live": "En direct",
+    "clear_chat": "Effacer la discussion",
+    "minimize": "Réduire",
+    "fullscreen": "Plein écran",
+    "close": "Fermer",
+    "close_chat": "Fermer la discussion IA",
+    "open_chat": "Ouvrir la discussion IA",
+    "tooltip_companion": "Votre compagnon Tut",
+    "greeting": "Bonjour! Je suis **Tut**, votre guide personnel en Égypte. 🏺\n\nDemandez-moi n'importe quoi — prix des billets, meilleurs moments pour visiter, trésors cachés, ou de l'aide pour planifier votre itinéraire idéal.",
+    "error_busy": "Le trafic est dense en ce moment. Veuillez patienter un instant et réessayer. 🙏",
+    "error_general": "Désolé, une erreur s'est produite. Veuillez réessayer."
+  },
+  "input": {
+    "placeholder": "Posez des questions sur les monuments, prix, guides...",
+    "send": "Envoyer le message"
+  },
+  "receipt": {
+    "view_edit_cta": "Voir et Modifier les Détails",
+    "total_est_price": "Prix Est. Total",
+    "currency": "EGP",
+    "days": "{count, plural, =1 {1 Jour} other {# Jours}}"
+  },
+  "drawer": {
+    "title": "Canevas d'Itinéraire en Direct",
+    "empty_state": "Demandez à Compass de créer votre voyage..."
+  }
+}

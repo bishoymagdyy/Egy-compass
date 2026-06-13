@@ -1,0 +1,31 @@
+{
+  "widget": {
+    "title": "Tut",
+    "subtitle": "Egypt Travel Assistant",
+    "live": "Live",
+    "clear_chat": "Clear chat",
+    "minimize": "Minimize",
+    "fullscreen": "Fullscreen",
+    "close": "Close",
+    "close_chat": "Close AI chat",
+    "open_chat": "Open AI chat",
+    "tooltip_companion": "your ai companion 'tut'",
+    "greeting": "Hello! I'm **Tut**, your personal Egypt guide. 🏺\n\nAsk me anything — ticket prices, best times to visit, hidden gems, or help planning your perfect itinerary.",
+    "error_busy": "Traffic is heavy right now. Please wait a moment and try again. 🙏",
+    "error_general": "Sorry, something went wrong. Please try again."
+  },
+  "input": {
+    "placeholder": "Ask about Egypt's landmarks, prices, guides...",
+    "send": "Send message"
+  },
+  "receipt": {
+    "view_edit_cta": "View & Edit Details",
+    "total_est_price": "Total Est. Price",
+    "currency": "EGP",
+    "days": "{count, plural, =1 {1 Day} other {# Days}}"
+  },
+  "drawer": {
+    "title": "Live Itinerary Canvas",
+    "empty_state": "Ask Compass to create your trip..."
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "Apply": {
+    "form": {
+      "bio_ar_title": "Biographie en arabe (Optionnel)",
+      "bio_ar_placeholder": "Biographie en arabe (Optionnel)...",
+      "bio_fr_title": "Biographie en français (Optionnel)",
+      "bio_fr_placeholder": "Biographie en français (Optionnel)...",
+      "bio_translations_title": "Bio et traductions",
+      "primary_bio_desc": "Ceci est votre bio publique principale. Elle doit comporter au moins 50 caractères.",
+      "bio_label": "À propos de vous (Bio)",
+      "bio_placeholder": "Parlez de vous aux voyageurs, de votre expertise et de ce qui rend vos visites spéciales. Minimum 50 caractères.",
+      "languages_label": "Langues Parlées",
+      "languages_placeholder": "Sélectionnez les langues",
+      "hourly_rate_label": "Taux Horaire (EGP)",
+      "hourly_rate_placeholder": "ex. : 200",
+      "cities_label": "Villes Disponibles",
+      "cities_placeholder": "Sélectionnez les villes",
+      "license_label": "Informations sur la Licence (Facultatif)",
+      "license_placeholder": "Entrez votre numéro de licence du Ministère du Tourisme ou ses détails.",
+      "submit_btn": "Soumettre la Candidature",
+      "submitting_btn": "Soumission...",
+      "success_msg": "Candidature soumise avec succès ! Nous examinerons votre profil.",
+      "error_msg": "Échec de la soumission de la candidature. Veuillez vérifier vos entrées.",
+      "auth_required": "Vous devez être connecté pour postuler en tant que guide."
+    },
+    "title": "Devenez un Guide",
+    "subtitle": "Partagez les merveilles de l'Égypte avec le monde entier et gagnez à vos propres conditions.",
+    "status": {
+      "pending_title": "Candidature en cours d'examen",
+      "pending_desc": "Votre candidature a été reçue et est actuellement en cours d'examen par notre équipe. Nous vous informerons dès qu'une décision sera prise.",
+      "approved_title": "Vous êtes un Guide !",
+      "approved_desc": "Votre candidature a été approuvée. Rendez-vous sur votre tableau de bord pour gérer votre emploi du temps et vos visites.",
+      "dashboard_btn": "Aller au Tableau de bord",
+      "rejected_notice": "Votre précédente candidature a été refusée. Vous pouvez mettre à jour vos informations et postuler à nouveau ci-dessous."
+    }
+  },
+  "Directory": {
+    "meta_title": "Guides Touristiques — Egypt Compass",
+    "meta_desc": "Parcourez nos guides touristiques experts et vérifiés et trouvez le guide idéal pour votre aventure égyptienne.",
+    "badge": "Guides Experts",
+    "title": "Tous les Guides Experts",
+    "subtitle": "Des experts vérifiés prêts à donner vie aux histoires de l'Égypte.",
+    "Filters": {
+      "filters_title": "Filtres",
+      "location_label": "Localisation",
+      "language_label": "Langue",
+      "all_cities": "Toutes les villes",
+      "all_languages": "Toutes les langues",
+      "search_placeholder": "Rechercher par nom ou bio...",
+      "city_placeholder": "Sélectionner une ville",
+      "language_placeholder": "Sélectionner une langue",
+      "max_rate_placeholder": "Taux horaire max (EGP)",
+      "max_rate_label": "Taux horaire max (EGP)",
+      "up_to_rate": "Jusqu'à {rate} EGP/h",
+      "apply_filters": "Appliquer les filtres",
+      "clear_filters": "Tout effacer"
+    },
+    "empty_title": "Aucun guide trouvé",
+    "empty_desc": "Il n'y a aucun guide approuvé disponible pour le moment. Revenez plus tard !",
+    "showing_results": "{count} guides disponibles",
+    "hourly_rate": "Taux Horaire",
+    "new_guide": "Nouveau Guide"
+  },
+  "Profile": {
+    "not_found": "Guide non trouvé",
+    "back_to_directory": "Retour à l'annuaire",
+    "default_name": "Guide touristique",
+    "verified_expert": "Expert vérifié",
+    "about_name": "À propos de {name}",
+    "empty_bio": "Ce guide n'a pas encore ajouté de biographie.",
+    "languages": "Langues parlées",
+    "available_in": "Disponible en",
+    "hourly_rate": "Taux horaire",
+    "egp_hr": "EGP/hr",
+    "rating": "Note",
+    "new": "Nouveau",
+    "shift": "Équipe",
+    "to": "À",
+    "book_guide": "Réserver le guide",
+    "contact": "Contact",
+    "specialized_landmarks": "Sites Spécialisés"
+  },
+  "title": "Candidatures de Guides",
+  "subtitle": "Vérification des égyptologues d'élite et chercheurs de terrain.",
+  "directory_title": "Annuaire des Conservateurs",
+  "directory_subtitle": "Registre officiel des guides du patrimoine approuvés.",
+  "tabs": {
+    "pending": "Candidatures en attente",
+    "directory": "Guides approuvés"
+  },
+  "Common": {
+    "approve": "Approve",
+    "cancel": "Cancel"
+  },
+  "stats": {
+    "total_queue": "File d'attente",
+    "pending_label": "En attente"
+  },
+  "table": {
+    "name": "Nom",
+    "languages": "Langues",
+    "hourly_rate": "Taux (EGP/h)",
+    "status": "Statut",
+    "actions": "Actions",
+    "rating": "Évaluation",
+    "cities": "Villes",
+    "availability": "Disponibilité",
+    "earnings": "Gains Totaux"
+  },
+  "status": {
+    "pending": "En attente",
+    "approved": "Approuvé",
+    "rejected": "Rejeté",
+    "available": "Disponible",
+    "unavailable": "Indisponible"
+  },
+  "actions": {
+    "approve": "Approuver",
+    "reject": "Rejeter",
+    "view_profile": "Voir le Profil",
+    "assign_landmarks": "Assigner des Monuments",
+    "assign_all": "Tout Assigner",
+    "remove_landmarks": "Retirer des Monuments",
+    "remove_all": "Tout Effacer"
+  },
+  "dialogs": {
+    "approve_title": "Approuver le Guide",
+    "approve_desc": "Êtes-vous sûr de vouloir approuver ce guide? Il obtiendra l'accès Guide et sera ajouté à l'annuaire public.",
+    "reject_title": "Rejeter la Candidature",
+    "reject_desc": "Veuillez fournir une raison pour rejeter cette candidature (minimum 10 caractères).",
+    "reason_label": "Raison du rejet",
+    "reason_placeholder": "ex: Informations invérifiables...",
+    "assign_title": "Assigner des Monuments",
+    "remove_title": "Retirer des Monuments"
+  },
+  "profile": {
+    "title": "Portfolio du Guide",
+    "remove_all": "Tout effacer",
+    "assign_all": "Tout attribuer",
+    "weekdays": {
+      "0": "Dim",
+      "1": "Lun",
+      "2": "Mar",
+      "3": "Mer",
+      "4": "Jeu",
+      "5": "Ven",
+      "6": "Sam"
+    },
+    "subtitle": "Dossier complet et métriques opérationnelles.",
+    "return_list": "Retour au Registre",
+    "bio": "Bio du Conservateur",
+    "schedule": "Horaire Opérationnel",
+    "metrics": "Métriques Clés",
+    "days": "Jours Actifs",
+    "shifts": "Fenêtre de Travail",
+    "cities": "Villes couvertes",
+    "earnings": "Gains totaux",
+    "all_regions": "Toutes les régions",
+    "not_set": "Non défini",
+    "landmarks": "Artéfacts Assignés",
+    "expedition_history": "Historique des Expéditions",
+    "trips_found": "Voyages Trouvés",
+    "date": "Date",
+    "landmark": "Monument",
+    "status": "Statut",
+    "earned": "Gagné",
+    "assign_new": "Assigner un Nouvel Artéfact",
+    "no_landmarks": "Aucun artéfact actuellement assigné à ce conservateur."
+  },
+  "notifications": {
+    "approve_success": "Guide approuvé avec succès.",
+    "approve_failed": "Échec de l'approbation du guide.",
+    "reject_success": "Candidature rejetée.",
+    "reject_failed": "Échec du rejet de la candidature.",
+    "assign_success": "Monuments assignés avec succès.",
+    "assign_failed": "Échec de l'assignation des monuments.",
+    "remove_success": "Monuments retirés.",
+    "remove_failed": "Échec du retrait des monuments."
+  },
+  "empty": {
+    "no_pending": "Aucune candidature en attente pour le moment.",
+    "no_approved": "Aucun guide approuvé trouvé dans l'annuaire."
+  }
+}

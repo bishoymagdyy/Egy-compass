@@ -1,0 +1,87 @@
+{
+  "ledger": {
+    "title": "سجل الحجوزات",
+    "subtitle": "عرض وإدارة حجوزات المسافرين",
+    "search_placeholder": "البحث برقم الحجز أو اسم العميل...",
+    "export_csv": "تصدير CSV",
+    "manual_entry": "إضافة يدوية",
+    "no_bookings": "لا توجد حجوزات حتى الآن.",
+    "loading_records": "جاري تحميل الحجوزات...",
+    "error_loading": "حدث خطأ أثناء تحميل الحجوزات.",
+    "table": {
+      "id": "رقم الحجز",
+      "customer": "العميل",
+      "landmark": "المعلم",
+      "date": "التاريخ",
+      "status": "الحالة",
+      "actions": "إجراءات"
+    },
+    "status": {
+      "All": "الكل",
+      "Pending": "قيد الانتظار",
+      "Confirmed": "مؤكد",
+      "Cancelled": "ملغي",
+      "Completed": "مكتمل"
+    }
+  },
+  "dossier": {
+    "title": "تفاصيل الحجز",
+    "return_ledger": "العودة للحجوزات",
+    "record_corrupted": "حدث خطأ في الحجز",
+    "primary_destination": "وجهة الرحلة",
+    "primary_traveler": "المسافر الأساسي",
+    "expedition_date": "تاريخ الزيارة",
+    "group_comp": "العدد",
+    "guests": "{count} زوار",
+    "internal_metadata": "بيانات الحجز",
+    "curator_notes": "طلبات خاصة",
+    "no_notes": "لا توجد طلبات خاصة مسجلة لهذا المسافر.",
+    "paid": "مدفوع",
+    "pending": "قيد الانتظار",
+    "guide_panel": {
+      "title": "اختيار المرشد",
+      "assigned_guide": "المرشد المعين",
+      "approved_curator": "مرشد معتمد",
+      "rating": "التقييم",
+      "price_per_hour": "ج.م/ساعة",
+      "remove_assignment": "إلغاء التعيين",
+      "independent_tour": "جولة ذاتية",
+      "independent_desc": "اختار المسافر جولة بدون مرشد. يمكنك تعيين مرشد يدوياً إذا لزم الأمر.",
+      "no_guides": "لا يوجد مرشدون متاحون حالياً لهذا المعلم.",
+      "estimated_fee": "الرسوم التقديرية",
+      "available": "متاح",
+      "assign_btn": "تعيين المرشد"
+    },
+    "timeline": {
+      "title": "سجل الحجز",
+      "created": "تم إنشاء الحجز",
+      "guide_assigned": "تم تعيين المرشد",
+      "awaiting_guide": "في انتظار المرشد",
+      "self_guided": "تم اختيار جولة ذاتية",
+      "confirmed": "تم تأكيد الحجز",
+      "cancelled": "تم إلغاء الحجز",
+      "completed": "اكتملت الجولة"
+    }
+  },
+  "notifications": {
+    "status_updated": "تم تحديث حالة الحجز بنجاح.",
+    "update_failed": "فشل تحديث حالة الحجز.",
+    "guide_assigned": "تم تعيين المرشد بنجاح.",
+    "assignment_failed": "حدث خطأ أثناء تعيين المرشد.",
+    "booking_cancelled": "تم إلغاء الحجز بنجاح.",
+    "cancel_failed": "فشل إلغاء الحجز."
+  },
+  "cancel_modal": {
+    "title": "إلغاء الحجز",
+    "description": "هل أنت متأكد من إلغاء الحجز؟ لا يمكن التراجع بعد الإلغاء، وسيتم إبلاغ جميع الأطراف المعنية. يرجى كتابة سبب واضح للإلغاء.",
+    "reason_label": "سبب الإلغاء",
+    "chars": "حرف",
+    "reason_placeholder": "مثال: تم الإلغاء بناءً على طلب المسافر...",
+    "btn_keep": "تراجع",
+    "btn_cancelling": "جاري الإلغاء...",
+    "btn_confirm": "تأكيد الإلغاء"
+  },
+  "validation": {
+    "reason_length": "يرجى كتابة سبب واضح (10 أحرف على الأقل)"
+  }
+}

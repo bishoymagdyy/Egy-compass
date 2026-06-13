@@ -1,0 +1,327 @@
+@import "tailwindcss";
+
+@theme {
+  /* ─────────────────────────────────────────────
+     EGY-COMPASS — "Gilded Curator" Design Tokens
+     ───────────────────────────────────────────── */
+
+  /* Fonts Binding */
+  --font-headline: var(--font-headline), serif;
+  --font-body: var(--font-body), sans-serif;
+  --font-label: var(--font-label), sans-serif;
+  --font-mono: var(--font-mono), monospace;
+
+  /* Dynamic Colors Mapped to Base CSS Variables */
+  --color-primary: var(--primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary: var(--on-primary);
+
+  --color-secondary: var(--secondary);
+  --color-on-secondary: var(--on-secondary);
+
+  --color-background: var(--background);
+  --color-on-background: var(--on-background);
+
+  --color-surface-container-lowest: var(--surface-lowest);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-highest: var(--surface-highest);
+  --color-surface-variant: var(--surface-variant);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+
+  --color-error: var(--error);
+  --color-on-error: var(--on-error);
+
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+
+  --color-tertiary: var(--tertiary);
+
+  --radius-md: 0.5rem;
+}
+
+@layer base {
+  :root {
+    /* Dark Mode (Default Obsidian) Constants */
+    --background: #1e1d1d;
+    --on-background: #e5e2e1;
+    --surface-lowest: #0d0d0d;
+    --surface-container: #201f1f;
+    --surface-highest: #353534;
+    --surface-variant: #4d4d4c;
+    --on-surface: #e5e2e1;
+    --on-surface-variant: #d0c5b4;
+
+    --primary: #e6c479;
+    --primary-container: #c9a961;
+    --on-primary: #3f2e00;
+
+    --secondary: #cfc5ba;
+    --on-secondary: #353028;
+
+    --tertiary: #dfa384;
+
+    --error: #ffb4ab;
+    --on-error: #690005;
+
+    --outline: rgba(153, 144, 128, 0.2);
+    --outline-variant: #4d4639;
+    --glass-bg: rgba(28, 27, 27, 0.7);
+
+    /* Background Overlay Constants */
+    --bg-gradient-start: rgba(19, 19, 19, 0.85);
+    --bg-gradient-end: rgba(19, 19, 19, 0.95);
+    --bg-vignette: rgba(19, 19, 19, 0.6);
+
+    /* Responsive Spacing Tokens */
+    --page-px: 1.5rem;
+    /* 24px on mobile */
+  }
+
+  @media (min-width: 768px) {
+    :root {
+      --page-px: 2.5rem;
+      /* 40px on tablet/desktop */
+    }
+  }
+
+  /* 🏛️ "Sand & Papyrus" Light Mode Refinement */
+  .light {
+    --background: #fafaf8;
+    --on-background: #1c1b18;
+    --surface-lowest: #ffffff;
+    --surface-container: #f4f2ee;
+    --surface-highest: #e0ddd6;
+    --surface-variant: #edebe6;
+    --on-surface: #1c1b18;
+    --on-surface-variant: #4f4b46;
+
+    --primary: #9a6e00;
+    --primary-container: #dab665;
+    --on-primary: #ffffff;
+
+    --secondary: #635f56;
+    --on-secondary: #ffffff;
+
+    --tertiary: #924c2e;
+
+    --error: #ba1a1a;
+    --on-error: #ffffff;
+
+    --outline: rgba(154, 110, 0, 0.15);
+    --outline-variant: #c4c1b9;
+    --glass-bg: rgba(250, 250, 248, 0.82);
+
+    /* Background Overlay Light Refinement */
+    --bg-gradient-start: rgba(250, 250, 248, 0.70);
+    --bg-gradient-end: rgba(244, 242, 238, 0.90);
+    --bg-vignette: rgba(250, 250, 248, 0.4);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--on-background);
+    @apply transition-colors duration-500 font-body antialiased;
+  }
+
+  /* 🕌 Heritage RTL Font Swap */
+  [dir="rtl"],
+  [dir="rtl"] body {
+    font-family: var(--font-arabic), sans-serif;
+  }
+
+  /* Specific typography overrides for Arabic */
+  [dir="rtl"] .font-headline {
+    font-family: var(--font-arabic), serif;
+    font-weight: 700;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--outline);
+  }
+
+  .gold-gradient {
+    /* Dynamics based on theme */
+    background: linear-gradient(135deg, var(--primary) 0%, #c9a961 100%);
+  }
+
+  /* Logic Properties for RTL Support */
+  .ms-auto {
+    margin-inline-start: auto;
+  }
+
+  .me-auto {
+    margin-inline-end: auto;
+  }
+
+  .ps-4 {
+    padding-inline-start: 1rem;
+  }
+
+  .pe-4 {
+    padding-inline-end: 1rem;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari and Opera */
+  }
+
+  /* Elegant Thin Scrollbar */
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: var(--outline) transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: var(--outline-variant);
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: var(--primary);
+  }
+
+  /* 🥖 Gilded Toast Styling — "Liquid Gold" Edition */
+  @keyframes liquid-flow {
+    0% {
+      background-position: 0% 50%;
+    }
+
+    50% {
+      background-position: 100% 50%;
+    }
+
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  .gilded-toast {
+    @apply rounded-xl border border-white/50 shadow-2xl px-5 py-4 flex items-center gap-4;
+    background: linear-gradient(135deg,
+        var(--primary) 0%,
+        #fceabb 25%,
+        var(--primary) 50%,
+        #fceabb 75%,
+        var(--primary) 100%) !important;
+    background-size: 400% 400% !important;
+    animation: liquid-flow 12s ease infinite !important;
+    color: #3f2e00 !important;
+    /* Force refined dark brown for consistency on gold */
+    font-family: var(--font-label) !important;
+    font-size: 13px !important;
+    min-width: 320px;
+    letter-spacing: 0.04em;
+    font-weight: 700;
+    position: relative;
+    overflow: hidden;
+    box-shadow:
+      0 10px 40px -10px rgba(154, 110, 0, 0.5),
+      inset 0 1px 2px rgba(255, 255, 255, 0.6) !important;
+  }
+
+  .gilded-toast::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(105deg,
+        transparent 30%,
+        rgba(255, 255, 255, 0.4) 45%,
+        rgba(255, 255, 255, 0.4) 55%,
+        transparent 70%);
+    background-size: 200% 100%;
+    animation: shimmer 6s infinite linear;
+    pointer-events: none;
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+
+    100% {
+      background-position: 200% 0;
+    }
+  }
+
+  .gilded-toast-success {
+    box-shadow: 0 0 25px rgba(34, 197, 94, 0.5), 0 15px 40px rgba(154, 110, 0, 0.4) !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.7) !important;
+  }
+
+  .gilded-toast-error {
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.4), 0 10px 30px rgba(154, 110, 0, 0.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  }
+
+  .gilded-toast-info {
+    box-shadow: 0 0 20px rgba(154, 110, 0, 0.2), 0 10px 30px rgba(154, 110, 0, 0.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  }
+
+  /* Fix Nested Cards in Leaflet Popups */
+  .premium-popup .leaflet-popup-content-wrapper {
+    background: transparent !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+  }
+  .premium-popup .leaflet-popup-content {
+    margin: 0 !important;
+    width: auto !important;
+  }
+  .premium-popup .leaflet-popup-tip {
+    background: var(--surface-container-high) !important;
+    box-shadow: none !important;
+  }
+
+  /* Custom Leaflet Close Button for Premium Popups */
+  .premium-popup .leaflet-popup-close-button {
+    color: rgba(255, 255, 255, 0.7) !important;
+    background: rgba(0, 0, 0, 0.4) !important;
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 6px !important;
+    width: 24px !important;
+    height: 24px !important;
+    top: 8px !important;
+    right: 8px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 16px !important;
+    text-decoration: none !important;
+    z-index: 50 !important;
+    transition: all 0.2s ease !important;
+  }
+
+  .premium-popup .leaflet-popup-close-button:hover {
+    background: rgba(0, 0, 0, 0.6) !important;
+    color: white !important;
+    border-color: rgba(255, 255, 255, 0.3) !important;
+  }
+}

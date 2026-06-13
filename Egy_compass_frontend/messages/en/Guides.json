@@ -1,0 +1,185 @@
+{
+  "Apply": {
+    "form": {
+      "bio_ar_title": "Arabic Biography (Optional)",
+      "bio_ar_placeholder": "Arabic Biography (Optional)...",
+      "bio_fr_title": "French Biography (Optional)",
+      "bio_fr_placeholder": "French Biography (Optional)...",
+      "bio_translations_title": "Bio & Translations",
+      "primary_bio_desc": "This is your primary public bio. It must be at least 50 characters.",
+      "bio_label": "About You (Bio)",
+      "bio_placeholder": "Tell travelers about yourself, your expertise, and what makes your tours special. Minimum 50 characters.",
+      "languages_label": "Languages Spoken",
+      "languages_placeholder": "Select languages",
+      "hourly_rate_label": "Hourly Rate (EGP)",
+      "hourly_rate_placeholder": "e.g., 200",
+      "cities_label": "Available Cities",
+      "cities_placeholder": "Select available cities",
+      "license_label": "License Information (Optional)",
+      "license_placeholder": "Enter your Ministry of Tourism license number or details.",
+      "submit_btn": "Submit Application",
+      "submitting_btn": "Submitting...",
+      "success_msg": "Application submitted successfully! We will review your profile.",
+      "error_msg": "Failed to submit application. Please check your inputs.",
+      "auth_required": "You must be logged in to apply as a guide."
+    },
+    "title": "Become a Guide",
+    "subtitle": "Share Egypt's wonders with the world and earn on your own terms.",
+    "status": {
+      "pending_title": "Application Under Review",
+      "pending_desc": "Your application has been received and is currently being reviewed by our team. We will notify you once a decision has been made.",
+      "approved_title": "You are a Guide!",
+      "approved_desc": "Your application was approved. Head over to your dashboard to manage your schedule and trips.",
+      "dashboard_btn": "Go to Dashboard",
+      "rejected_notice": "Your previous application was declined. You may update your information and re-apply below."
+    }
+  },
+  "Directory": {
+    "meta_title": "Tour Guides — Egypt Compass",
+    "meta_desc": "Browse our expert, verified tour guides and find the perfect guide for your Egyptian adventure.",
+    "badge": "Expert Guides",
+    "title": "All Expert Guides",
+    "subtitle": "Verified experts ready to bring Egypt's stories to life.",
+    "Filters": {
+      "filters_title": "Filters",
+      "location_label": "Location",
+      "language_label": "Language",
+      "all_cities": "All Cities",
+      "all_languages": "All Languages",
+      "search_placeholder": "Search by name or bio...",
+      "city_placeholder": "Select City",
+      "language_placeholder": "Select Language",
+      "max_rate_placeholder": "Max Hourly Rate (EGP)",
+      "max_rate_label": "Max Hourly Rate (EGP)",
+      "up_to_rate": "Up to {rate} EGP/hr",
+      "apply_filters": "Apply Filters",
+      "clear_filters": "Clear All"
+    },
+    "empty_title": "No Guides Found",
+    "empty_desc": "There are no approved guides available at the moment. Check back soon!",
+    "showing_results": "{count} guides available",
+    "hourly_rate": "Hourly Rate",
+    "new_guide": "New Guide"
+  },
+  "Profile": {
+    "not_found": "Guide Not Found",
+    "back_to_directory": "Back to Directory",
+    "default_name": "Tour Guide",
+    "verified_expert": "Verified Expert",
+    "about_name": "About {name}",
+    "empty_bio": "This guide hasn't added a bio yet.",
+    "languages": "Languages Spoken",
+    "available_in": "Available In",
+    "hourly_rate": "Hourly Rate",
+    "egp_hr": "EGP/hr",
+    "rating": "Rating",
+    "new": "New",
+    "shift": "Shift",
+    "to": "To",
+    "book_guide": "Book Guide",
+    "contact": "Contact",
+    "specialized_landmarks": "Specialized Landmarks"
+  },
+  "title": "Guide Applications",
+  "subtitle": "Review and approve new tour guides.",
+  "directory_title": "All Guides",
+  "directory_subtitle": "A list of all approved tour guides.",
+  "tabs": {
+    "pending": "Pending Applications",
+    "directory": "Approved Guides"
+  },
+  "Common": {
+    "approve": "Approve",
+    "cancel": "Cancel"
+  },
+  "stats": {
+    "total_queue": "Total Queue",
+    "pending_label": "Pending"
+  },
+  "table": {
+    "name": "Name",
+    "languages": "Languages",
+    "hourly_rate": "Rate (EGP/hr)",
+    "status": "Status",
+    "actions": "Actions",
+    "rating": "Rating",
+    "cities": "Cities",
+    "availability": "Availability",
+    "earnings": "Total Earnings"
+  },
+  "status": {
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "available": "Available",
+    "unavailable": "Unavailable"
+  },
+  "actions": {
+    "approve": "Approve",
+    "reject": "Reject",
+    "view_profile": "View Profile",
+    "assign_landmarks": "Assign Landmarks",
+    "assign_all": "Assign All",
+    "remove_landmarks": "Remove Landmarks",
+    "remove_all": "Clear All"
+  },
+  "dialogs": {
+    "approve_title": "Approve Guide",
+    "approve_desc": "Are you sure you want to approve this guide? They will be granted full Guide access and added to the public directory.",
+    "reject_title": "Reject Application",
+    "reject_desc": "Please provide a reason for rejecting this application (minimum 10 characters).",
+    "reason_label": "Rejection Reason",
+    "reason_placeholder": "e.g., Unverifiable credentials...",
+    "assign_title": "Assign Landmarks",
+    "remove_title": "Remove Landmarks"
+  },
+  "profile": {
+    "title": "Guide Profile",
+    "remove_all": "Clear All",
+    "assign_all": "Assign All",
+    "weekdays": {
+      "0": "Sun",
+      "1": "Mon",
+      "2": "Tue",
+      "3": "Wed",
+      "4": "Thu",
+      "5": "Fri",
+      "6": "Sat"
+    },
+    "subtitle": "Guide details and performance metrics.",
+    "return_list": "Return to Directory",
+    "bio": "Biography",
+    "schedule": "Work Schedule",
+    "metrics": "Key Metrics",
+    "days": "Active Days",
+    "shifts": "Shift Window",
+    "cities": "Cities Covered",
+    "earnings": "Total Earnings",
+    "all_regions": "All Regions",
+    "not_set": "Not Set",
+    "landmarks": "Assigned Landmarks",
+    "expedition_history": "Trip History",
+    "trips_found": "Trips Found",
+    "date": "Date",
+    "landmark": "Landmark",
+    "status_label": "Status",
+    "status": "Status",
+    "earned": "Earned",
+    "assign_new": "Assign New Landmark",
+    "no_landmarks": "No landmarks currently assigned to this guide."
+  },
+  "notifications": {
+    "approve_success": "Guide approved successfully.",
+    "approve_failed": "Failed to approve guide.",
+    "reject_success": "Guide rejected.",
+    "reject_failed": "Failed to reject guide.",
+    "assign_success": "Landmarks assigned to guide.",
+    "assign_failed": "Failed to assign landmarks.",
+    "remove_success": "Landmarks removed.",
+    "remove_failed": "Failed to remove landmarks."
+  },
+  "empty": {
+    "no_pending": "No pending applications at this time.",
+    "no_approved": "No approved guides found in the directory."
+  }
+}

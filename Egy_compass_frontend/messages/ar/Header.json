@@ -1,0 +1,14 @@
+{
+  "admin_overview": "نظرة عامة على الإدارة",
+  "access_level": "صلاحية {level}",
+  "curator_admin": "مدير النظام",
+  "switch_language": "تغيير اللغة",
+  "toggle_theme": "تبديل الوضع",
+  "notifications": "الإشعارات",
+  "open_menu": "فتح القائمة الجانبية",
+  "LocaleModal": {
+    "protocol": "الإعدادات",
+    "linguistic_lens": "اختيار اللغة",
+    "sync_active": "تم حفظ اللغة"
+  }
+}

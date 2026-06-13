@@ -1,0 +1,16 @@
+{
+  "save": "حفظ",
+  "cancel": "إلغاء",
+  "loading": "جاري التحميل...",
+  "search": "بحث...",
+  "confirmation": {
+    "confirm": "تأكيد",
+    "cancel": "إلغاء",
+    "warning": "تحذير",
+    "danger_action": "إجراء غير قابل للتراجع"
+  },
+  "pagination": {
+    "previous": "السابق",
+    "next": "التالي"
+  }
+}

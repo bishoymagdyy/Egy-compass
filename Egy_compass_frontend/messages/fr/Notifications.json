@@ -1,0 +1,42 @@
+{
+  "title": "Notifications",
+  "subtitle": "Restez informé de vos dernières activités",
+  "unread": "non lu(s)",
+  "mark_all_read": "Tout marquer comme lu",
+  "mark_as_read": "Marquer comme lu",
+  "view_all": "Voir toutes les notifications",
+  "no_notifications": "Aucune notification",
+  "no_unread": "Aucune notification non lue",
+  "no_read": "Aucune notification lue",
+  "error_loading": "Échec du chargement des notifications",
+  "try_again": "Réessayer",
+  "filter": "Filtrer",
+  "filter_all": "Tous",
+  "filter_unread": "Non lu",
+  "filter_read": "Lu",
+  "mark_read": "Marquer comme lu",
+  "types": {
+    "BOOKING_CREATED": "Réservation créée",
+    "BOOKING_CANCELLED": "Réservation annulée",
+    "PAYMENT_SUCCESS": "Paiement réussi",
+    "ITINERARY_CONFIRMED": "Itinéraire confirmé",
+    "ITINERARY_CANCELLED": "Itinéraire annulé",
+    "GUIDE_ASSIGNED": "Guide assigné",
+    "GUIDE_APPROVED": "Guide approuvé",
+    "GUIDE_REJECTED": "Guide rejeté",
+    "NEW_ASSIGNMENT": "Nouvelle affectation",
+    "ASSIGNMENT_CANCELLED": "Affectation annulée"
+  },
+  "bodies": {
+    "BOOKING_CREATED": "Votre billet est sécurisé ! Veuillez vérifier pour le paiement.",
+    "BOOKING_CANCELLED": "Votre voyage a été annulé.",
+    "PAYMENT_SUCCESS": "Nous avons reçu votre paiement.",
+    "ITINERARY_CONFIRMED": "Votre itinéraire a été confirmé et est prêt pour votre voyage.",
+    "ITINERARY_CANCELLED": "Votre itinéraire a été annulé.",
+    "GUIDE_ASSIGNED": "Un guide a été assigné à votre voyage !",
+    "GUIDE_APPROVED": "Félicitations ! Vous êtes maintenant un guide touristique officiel.",
+    "GUIDE_REJECTED": "Votre candidature de guide n'a pas été approuvée.",
+    "NEW_ASSIGNMENT": "Vous avez été assigné pour guider un groupe.",
+    "ASSIGNMENT_CANCELLED": "Votre visite prévue a été annulée."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Registre des Passagers",
+  "subtitle": "Gérez tous les touristes et utilisateurs standard naviguant dans l'écosystème.",
+  "search_placeholder": "Rechercher par nom ou email...",
+  "table": {
+    "name": "Nom",
+    "email": "Email",
+    "status": "Statut",
+    "joined": "Rejoint le",
+    "actions": "Actions"
+  },
+  "status": {
+    "active": "Actif",
+    "suspended": "Suspendu"
+  },
+  "actions": {
+    "details": "Voir les détails",
+    "suspend": "Suspendre l'utilisateur",
+    "unsuspend": "Réactiver l'utilisateur",
+    "cancel": "Annuler"
+  },
+  "dialogs": {
+    "suspend_title": "Suspendre le Passager",
+    "suspend_desc": "Êtes-vous sûr de vouloir suspendre cet utilisateur ? Il ne pourra plus se connecter ou réserver des itinéraires.",
+    "unsuspend_title": "Réactiver le Passager",
+    "unsuspend_desc": "Êtes-vous sûr de vouloir rétablir l'accès de cet utilisateur ?"
+  },
+  "notifications": {
+    "suspend_success": "Utilisateur suspendu avec succès.",
+    "suspend_failed": "Échec de la suspension de l'utilisateur.",
+    "unsuspend_success": "Accès de l'utilisateur rétabli.",
+    "unsuspend_failed": "Échec du rétablissement de l'accès."
+  },
+  "empty": "Aucun passager trouvé correspondant à vos critères.",
+  "profile": {
+    "title": "Profil du Passager",
+    "vital_records": "Identité Primaire",
+    "activity_history": "Historique d'Activité",
+    "email": "Adresse Email",
+    "joined": "Rejoint le",
+    "auth_provider": "Source d'Authentification",
+    "no_events": "Aucun événement enregistré.",
+    "stats": {
+      "trips": "Voyages Totaux",
+      "age": "Ancienneté du Compte",
+      "verdict": "Statut du Compte"
+    },
+    "status": {
+      "compromised": "Suspendu",
+      "exemplary": "Actif"
+    },
+    "actions": {
+      "suspended": "Accès Restreint",
+      "unsuspended": "Accès Rétabli",
+      "deactivated": "Compte Fermé",
+      "upgraded": "Promu au rang de Guide",
+      "verified": "Identité Vérifiée",
+      "joined_system": "Profil Enregistré"
+    },
+    "error": "Erreur d'Accès",
+    "error_desc": "Échec de la récupération de l'historique utilisateur."
+  }
+}

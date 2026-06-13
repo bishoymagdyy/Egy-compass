@@ -1,0 +1,16 @@
+{
+  "save": "Save",
+  "cancel": "Cancel",
+  "loading": "Loading...",
+  "search": "Search...",
+  "confirmation": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "warning": "Warning",
+    "danger_action": "Irreversible Action"
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next"
+  }
+}

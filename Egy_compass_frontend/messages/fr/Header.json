@@ -1,0 +1,14 @@
+{
+  "admin_overview": "Aperçu de l'Admin",
+  "access_level": "Accès {level}",
+  "curator_admin": "Admin Conservateur",
+  "switch_language": "Changer la Langue",
+  "toggle_theme": "Changer le Thème",
+  "notifications": "Notifications",
+  "open_menu": "Ouvrir le menu",
+  "LocaleModal": {
+    "protocol": "Protocole",
+    "linguistic_lens": "Lentille Linguistique",
+    "sync_active": "Synchronisation Linguistique Active"
+  }
+}

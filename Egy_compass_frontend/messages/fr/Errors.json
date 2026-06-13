@@ -1,0 +1,13 @@
+{
+  "not_found_title": "404 - Perdu dans les sables",
+  "not_found_subtitle": "Le chemin que vous cherchez a été repris par les dunes. Retournez au tableau de bord pour continuer votre exploration.",
+  "return_dashboard": "Retour au tableau de bord",
+  "cards": {
+    "last_known_title": "Dernière Connexion Active",
+    "last_known_val": "Les Grandes Archives de la Bibliothèque",
+    "relic_status_title": "Statut de la Relique",
+    "relic_status_val": "Perdu à cause de l'érosion environnementale",
+    "recovery_title": "Récupération Suggérée",
+    "recovery_val": "Consultez la Carte du Grand Prêtre"
+  }
+}

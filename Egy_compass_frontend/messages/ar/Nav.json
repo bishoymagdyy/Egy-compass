@@ -1,0 +1,19 @@
+{
+  "dashboard": "ملفي الشخصي",
+  "analytics": "التحليلات",
+  "bookings": "الحجوزات",
+  "itineraries": "البرامج",
+  "landmarks": "المعالم",
+  "guides": "المرشدين",
+  "users": "المسافرين",
+  "reviews": "التقييمات",
+  "settings": "الإعدادات",
+  "profile": "ملفي الشخصي",
+  "logout": "تسجيل الخروج",
+  "session_expired": "انتهت الجلسة، يرجى تسجيل الدخول مرة أخرى.",
+  "the_curator": "لوحة الإدارة",
+  "heritage_mgmt": "إدارة النظام",
+  "switch_to_guide": "التبديل إلى مرشد",
+  "support": "الدعم الفني",
+  "loading": "جاري التحميل..."
+}

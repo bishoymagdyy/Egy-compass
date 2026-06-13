@@ -1,0 +1,87 @@
+{
+  "ledger": {
+    "title": "All Bookings",
+    "subtitle": "View and manage traveler bookings",
+    "search_placeholder": "Search by ID or customer...",
+    "export_csv": "Export CSV",
+    "manual_entry": "Manual Entry",
+    "no_bookings": "The ledger is currently empty.",
+    "loading_records": "Loading Bookings...",
+    "error_loading": "Error accessing the ledger.",
+    "table": {
+      "id": "Booking ID",
+      "customer": "Customer Name",
+      "landmark": "Landmark",
+      "date": "Date",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "status": {
+      "All": "All Statuses",
+      "Pending": "Pending",
+      "Confirmed": "Confirmed",
+      "Cancelled": "Cancelled",
+      "Completed": "Completed"
+    }
+  },
+  "dossier": {
+    "title": "Booking Details",
+    "return_ledger": "Return to Bookings",
+    "record_corrupted": "Booking Error",
+    "primary_destination": "Primary Destination",
+    "primary_traveler": "Primary Traveler",
+    "expedition_date": "Tour Date",
+    "group_comp": "Group Size",
+    "guests": "{count} Guests",
+    "internal_metadata": "Booking Metadata",
+    "curator_notes": "Special Requests",
+    "no_notes": "No special requests recorded for this traveler.",
+    "paid": "Paid",
+    "pending": "Pending",
+    "guide_panel": {
+      "title": "Guide Selection",
+      "assigned_guide": "Assigned Guide",
+      "approved_curator": "Approved Guide",
+      "rating": "Rating",
+      "price_per_hour": "EGP/HR",
+      "remove_assignment": "Remove Guide",
+      "independent_tour": "Self-Guided Tour",
+      "independent_desc": "The traveler booked this without requesting a guide. You may still manually assign one.",
+      "no_guides": "No guides are currently available for this location.",
+      "estimated_fee": "Estimated Guide Fee",
+      "available": "Available",
+      "assign_btn": "Assign Guide"
+    },
+    "timeline": {
+      "title": "Booking Timeline",
+      "created": "Booking Created",
+      "guide_assigned": "Guide Assigned",
+      "awaiting_guide": "Awaiting Guide",
+      "self_guided": "Self-Guided Tour Selected",
+      "confirmed": "Booking Confirmed",
+      "cancelled": "Booking Cancelled",
+      "completed": "Tour Completed"
+    }
+  },
+  "notifications": {
+    "status_updated": "Booking status updated successfully",
+    "update_failed": "Failed to update booking status",
+    "guide_assigned": "Guide assigned successfully",
+    "assignment_failed": "Failed to assign guide",
+    "booking_cancelled": "Booking cancelled successfully",
+    "cancel_failed": "Failed to cancel booking"
+  },
+  "cancel_modal": {
+    "title": "Cancel Booking",
+    "description": "Are you sure you want to cancel this booking? This action cannot be undone and will notify all involved parties. Please provide a clear reason for cancellation.",
+    "reason_label": "Cancellation Reason",
+    "chars": "chars",
+    "reason_placeholder": "e.g. Requested by user due to schedule conflict...",
+    "btn_keep": "Keep Booking",
+    "btn_cancelling": "Cancelling...",
+    "btn_confirm": "Confirm Cancellation"
+  },
+  "validation": {
+    "reason_length": "Please provide a reason (minimum 10 characters)"
+  }
+}

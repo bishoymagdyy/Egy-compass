@@ -1,0 +1,71 @@
+{
+  "ledger": {
+    "title": "Grand Livre des Réservations",
+    "subtitle": "Dépôt en direct : Expéditions Archéologiques",
+    "search_placeholder": "Recherche par ID ou client...",
+    "export_csv": "Exporter CSV",
+    "manual_entry": "Entrée Manuelle",
+    "no_bookings": "Le registre est actuellement vide.",
+    "loading_records": "Déchiffrement des dossiers...",
+    "error_loading": "Erreur lors de l'accès au registre.",
+    "table": {
+      "id": "ID de Réservation",
+      "customer": "Nom du Client",
+      "landmark": "Site Touristique",
+      "date": "Date",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "status": {
+      "Pending": "En attente",
+      "Confirmed": "Confirmé",
+      "Cancelled": "Annulé",
+      "Completed": "Terminé"
+    }
+  },
+  "dossier": {
+    "title": "Dossier de Réservation",
+    "return_ledger": "Retour au Registre",
+    "record_corrupted": "Erreur d'Enregistrement",
+    "primary_destination": "Destination Principale",
+    "primary_traveler": "Voyageur Principal",
+    "expedition_date": "Date de l'Excursion",
+    "group_comp": "Taille du Groupe",
+    "guests": "{count} Invités",
+    "internal_metadata": "Métadonnées de Réservation",
+    "curator_notes": "Demandes Spéciales",
+    "no_notes": "Aucune demande spéciale enregistrée pour ce voyageur.",
+    "paid": "Payé",
+    "pending": "En attente",
+    "guide_panel": {
+      "title": "Sélection de Guide",
+      "assigned_guide": "Guide Assigné",
+      "approved_curator": "Guide Approuvé",
+      "rating": "Évaluation",
+      "price_per_hour": "EGP/HEURE",
+      "remove_assignment": "Supprimer le Guide",
+      "independent_tour": "Visite Autoguidée",
+      "independent_desc": "Le voyageur a réservé sans demander de guide. Vous pouvez toujours en assigner un manuellement.",
+      "no_guides": "Aucun guide n'est actuellement disponible pour cet endroit.",
+      "estimated_fee": "Frais de Guide Estimés",
+      "available": "Disponible",
+      "assign_btn": "Assigner le Guide"
+    },
+    "timeline": {
+      "title": "Chronologie",
+      "created": "Réservation Créée",
+      "guide_assigned": "Guide Assigné",
+      "awaiting_guide": "En Attente de Guide",
+      "self_guided": "Visite Autoguidée Sélectionnée",
+      "confirmed": "Réservation Confirmée",
+      "cancelled": "Réservation Annulée",
+      "completed": "Visite Terminée"
+    }
+  },
+  "notifications": {
+    "status_updated": "Statut de réservation mis à jour avec succès",
+    "update_failed": "Échec de la mise à jour du statut",
+    "guide_assigned": "Guide assigné avec succès",
+    "assignment_failed": "Échec de l'assignation du guide"
+  }
+}

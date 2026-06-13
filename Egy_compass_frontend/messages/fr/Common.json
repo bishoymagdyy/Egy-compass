@@ -1,0 +1,16 @@
+{
+  "save": "Enregistrer",
+  "cancel": "Annuler",
+  "loading": "Chargement...",
+  "search": "Rechercher...",
+  "confirmation": {
+    "confirm": "Confirmer",
+    "cancel": "Annuler",
+    "warning": "Avertissement",
+    "danger_action": "Action irréversible"
+  },
+  "pagination": {
+    "previous": "Précédent",
+    "next": "Suivant"
+  }
+}

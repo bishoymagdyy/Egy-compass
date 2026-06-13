@@ -1,0 +1,63 @@
+{
+  "title": "Travelers",
+  "subtitle": "Manage everyone using the platform.",
+  "search_placeholder": "Search by name or email...",
+  "table": {
+    "name": "Name",
+    "email": "Email",
+    "status": "Status",
+    "joined": "Joined",
+    "actions": "Actions"
+  },
+  "status": {
+    "active": "Active",
+    "suspended": "Suspended"
+  },
+  "actions": {
+    "details": "View Details",
+    "suspend": "Suspend User",
+    "unsuspend": "Unsuspend User",
+    "cancel": "Cancel"
+  },
+  "dialogs": {
+    "suspend_title": "Suspend Traveler",
+    "suspend_desc": "Are you sure you want to suspend this user? They will not be able to log in or book itineraries.",
+    "unsuspend_title": "Restore Traveler",
+    "unsuspend_desc": "Are you sure you want to restore access to this user?"
+  },
+  "notifications": {
+    "suspend_success": "User suspended successfully.",
+    "suspend_failed": "Failed to suspend user.",
+    "unsuspend_success": "User access restored.",
+    "unsuspend_failed": "Failed to restore access."
+  },
+  "empty": "No Travelers found matching your criteria.",
+  "profile": {
+    "title": "User Profile",
+    "vital_records": "User Details",
+    "activity_history": "Activity History",
+    "email": "Email Address",
+    "joined": "Joined Ecosystem",
+    "auth_provider": "Auth Provider",
+    "no_events": "No archival events recorded.",
+    "stats": {
+      "trips": "Lifetime Trips",
+      "age": "Account Age",
+      "verdict": "Account Status"
+    },
+    "status": {
+      "compromised": "Suspended",
+      "exemplary": "Active"
+    },
+    "actions": {
+      "suspended": "Access Restricted",
+      "unsuspended": "Access Restored",
+      "deactivated": "Account Closed",
+      "upgraded": "Promoted to Guide",
+      "verified": "Identity Verified",
+      "joined_system": "Profile Registered"
+    },
+    "error": "Access Error",
+    "error_desc": "Failed to retrieve the user's historical records."
+  }
+}

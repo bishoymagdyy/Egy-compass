@@ -1,0 +1,42 @@
+{
+  "title": "الإشعارات",
+  "subtitle": "ابق على اطلاع بآخر أنشطتك",
+  "unread": "غير مقروء",
+  "mark_all_read": "تحديد الكل كمقروء",
+  "mark_as_read": "تحديد كمقروء",
+  "view_all": "عرض جميع الإشعارات",
+  "no_notifications": "لا توجد إشعارات",
+  "no_unread": "لا توجد إشعارات غير مقروءة",
+  "no_read": "لا توجد إشعارات مقروءة",
+  "error_loading": "حدث خطأ أثناء تحميل الإشعارات",
+  "try_again": "حاول مرة أخرى",
+  "filter": "تصفية",
+  "filter_all": "الكل",
+  "filter_unread": "غير مقروء",
+  "filter_read": "مقروء",
+  "mark_read": "تحديد كمقروء",
+  "types": {
+    "BOOKING_CREATED": "تم الحجز",
+    "BOOKING_CANCELLED": "تم إلغاء الحجز",
+    "PAYMENT_SUCCESS": "تم الدفع بنجاح",
+    "ITINERARY_CONFIRMED": "تم تأكيد البرنامج",
+    "ITINERARY_CANCELLED": "تم إلغاء البرنامج",
+    "GUIDE_ASSIGNED": "تم تعيين المرشد",
+    "GUIDE_APPROVED": "تم اعتمادك كمرشد",
+    "GUIDE_REJECTED": "تم رفض طلب المرشد",
+    "NEW_ASSIGNMENT": "مهمة إرشاد جديدة",
+    "ASSIGNMENT_CANCELLED": "إلغاء مهمة إرشاد"
+  },
+  "bodies": {
+    "BOOKING_CREATED": "تم تسجيل تذكرتك! يرجى إتمام عملية الدفع.",
+    "BOOKING_CANCELLED": "تم إلغاء حجز الرحلة.",
+    "PAYMENT_SUCCESS": "تم استلام دفعتك بنجاح.",
+    "ITINERARY_CONFIRMED": "تم تأكيد برنامجك السياحي وهو جاهز للرحلة.",
+    "ITINERARY_CANCELLED": "تم إلغاء برنامجك السياحي.",
+    "GUIDE_ASSIGNED": "تم تعيين مرشد متميز لرحلتك!",
+    "GUIDE_APPROVED": "تهانينا! أنت الآن مرشد سياحي معتمد.",
+    "GUIDE_REJECTED": "عذراً، لم تتم الموافقة على طلبك كمرشد هذه المرة.",
+    "NEW_ASSIGNMENT": "تم تعيينك كمرشد لرحلة جديدة.",
+    "ASSIGNMENT_CANCELLED": "تم إلغاء الرحلة المعينة لك."
+  }
+}

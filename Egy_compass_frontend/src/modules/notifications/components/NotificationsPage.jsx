@@ -1,0 +1,93 @@
+"use client";
+
+import React, { useState } from "react";
+import { Pagination } from "@/src/components/shared/ui/Pagination";
+import { 
+  useNotifications, 
+  useMarkNotificationRead,
+  useMarkAllNotificationsRead 
+} from "@/src/modules/notifications/hooks/useNotifications";
+import { notificationsService } from "../services/notifications.service";
+import { toast } from "sonner";
+import { NotificationsHeader } from "./NotificationsHeader";
+import { NotificationsFilter } from "./NotificationsFilter";
+import { NotificationsList } from "./NotificationsList";
+
+/**
+ * NotificationsPage - Full notifications list page
+ */
+export default function NotificationsPage() {
+  const [filter, setFilter] = useState("all");
+  const [page, setPage] = useState(1);
+  const limit = 15;
+  
+  // Build query params
+  const queryParams = {
+    page,
+    limit,
+    ...(filter === "unread" && { isRead: "false" }),
+    ...(filter === "read" && { isRead: "true" }),
+  };
+  
+  const { data, isLoading, isError, refetch } = useNotifications(queryParams);
+  const { mutate: markAsRead, isPending: isMarkingRead } = useMarkNotificationRead();
+  const { mutate: markAllRead, isPending: isMarkingAll } = useMarkAllNotificationsRead();
+  const notifications = data?.results || [];
+  const pagination = data?.pagination || {};
+  const totalPages = pagination?.totalPages || 1;
+  const unreadCount = data?.unreadCount || 0;
+  const handlePageChange = (newPage) => {
+    setPage(newPage);
+  };
+  
+  const handleFilterChange = (value) => {
+    if (value) {
+      setFilter(value);
+      setPage(1);
+    }
+  };
+  
+  const handleMarkAsRead = (id) => {
+    if (!isMarkingRead) {
+      markAsRead(id);
+    }
+  };
+
+  return (
+    <main className="grow flex flex-col space-y-4 md:space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-700 p-4 md:p-0">
+      <NotificationsHeader
+        unreadCount={unreadCount}
+        onMarkAllRead={() => markAllRead()}
+        isMarkingAllRead={isMarkingAll}
+      />
+      
+      <NotificationsFilter
+        filter={filter}
+        onFilterChange={handleFilterChange}
+        unreadCount={unreadCount}
+      />
+      
+      <div className="grow">
+        <NotificationsList
+          notifications={notifications}
+          isLoading={isLoading}
+          isError={isError}
+          onRetry={() => refetch()}
+          onRead={handleMarkAsRead}
+          filterState={filter}
+        />
+      </div>
+      
+      {/* Pagination */}
+      {!isLoading && !isError && totalPages > 1 && (
+        <div className="py-4 md:py-8 flex justify-center border-t border-outline-variant/10">
+          <Pagination 
+            currentPage={page} 
+            totalPages={totalPages} 
+            onPageChange={handlePageChange} 
+          />
+        </div>
+      )}
+    </main>
+  );
+}

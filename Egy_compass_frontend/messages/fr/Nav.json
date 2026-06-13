@@ -1,0 +1,19 @@
+{
+  "dashboard": "Tableau de bord",
+  "analytics": "Analytique",
+  "bookings": "Réservations",
+  "itineraries": "Itinéraires",
+  "landmarks": "Monuments",
+  "guides": "Guides",
+  "users": "Passagers",
+  "reviews": "Avis",
+  "settings": "Paramètres",
+  "profile": "Mon Profil",
+  "logout": "Déconnexion",
+  "session_expired": "Session expirée, veuillez vous reconnecter.",
+  "the_curator": "Le Conservateur",
+  "heritage_mgmt": "Gestion du Patrimoine",
+  "switch_to_guide": "Passer en mode Guide",
+  "support": "Assistance",
+  "loading": "Chargement..."
+}

@@ -1,0 +1,164 @@
+/* ─────────────────────────────────────────────────────────────
+   EGY-COMPASS — Gilded Curator DatePicker Styling (Theme-Aware)
+   ───────────────────────────────────────────────────────────── */
+
+/* Wrapper doesn't need to be full width */
+.react-datepicker-wrapper {
+    width: auto;
+}
+
+/* Calendar popup */
+.react-datepicker {
+    font-family: var(--font-body) !important;
+    background-color: var(--surface-container) !important;
+    color: var(--on-surface) !important;
+    border: 1px solid var(--outline-variant) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18) !important;
+    overflow: hidden;
+    padding: 4px;
+}
+
+/* Month container inside the calendar */
+.react-datepicker__month-container {
+    background-color: var(--surface-container) !important;
+    float: none;
+}
+
+/* Header row with month/year title */
+.react-datepicker__header {
+    background-color: var(--surface-container) !important;
+    border-bottom: 1px solid var(--outline-variant) !important;
+    padding-top: 12px !important;
+    padding-bottom: 8px !important;
+}
+
+/* Month + year label */
+.react-datepicker__current-month {
+    color: var(--primary) !important;
+    font-family: var(--font-headline), serif !important;
+    font-style: italic;
+    font-size: 1rem !important;
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+}
+
+/* Day-of-week headers (Sun, Mon, ...) */
+.react-datepicker__day-name {
+    color: var(--on-surface-variant) !important;
+    font-size: 0.7rem !important;
+    font-family: var(--font-label), sans-serif !important;
+    font-weight: 600;
+    opacity: 0.6;
+    width: 2rem !important;
+    margin: 0.1rem !important;
+}
+
+/* Day cells */
+.react-datepicker__day {
+    color: var(--on-surface) !important;
+    border-radius: 8px !important;
+    font-size: 0.8rem !important;
+    width: 2rem !important;
+    height: 2rem !important;
+    line-height: 2rem !important;
+    margin: 0.1rem !important;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+/* Hover */
+.react-datepicker__day:hover {
+    background-color: var(--primary) !important;
+    color: var(--on-primary) !important;
+    border-radius: 8px !important;
+}
+
+/* Selected / active / in-range */
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+    background-color: var(--primary) !important;
+    color: var(--on-primary) !important;
+    border-radius: 8px !important;
+    font-weight: 700;
+}
+
+/* In-range highlight */
+.react-datepicker__day--in-range,
+.react-datepicker__day--in-selecting-range {
+    background-color: var(--primary-container) !important;
+    color: var(--on-primary) !important;
+    border-radius: 0 !important;
+    opacity: 0.85;
+}
+
+/* Range start/end caps */
+.react-datepicker__day--range-start,
+.react-datepicker__day--selecting-range-start,
+.react-datepicker__day--range-end,
+.react-datepicker__day--selecting-range-end {
+    background-color: var(--primary) !important;
+    color: var(--on-primary) !important;
+    border-radius: 8px !important;
+    font-weight: 700;
+    opacity: 1 !important;
+}
+
+/* Faded days outside current month */
+.react-datepicker__day--outside-month {
+    opacity: 0.25 !important;
+}
+
+/* Nav arrows */
+.react-datepicker__navigation-icon::before {
+    border-color: var(--primary) !important;
+}
+
+.react-datepicker__navigation:hover *::before {
+    border-color: var(--primary-container) !important;
+}
+
+/* No triangle */
+.react-datepicker__triangle {
+    display: none;
+}
+
+/* Clear (X) button — position and color */
+.react-datepicker__close-icon {
+    right: 8px !important;
+    left: auto !important;
+}
+
+[dir="rtl"] .react-datepicker__close-icon {
+    right: auto !important;
+    left: 8px !important;
+}
+
+.react-datepicker__close-icon::after {
+    background-color: transparent !important;
+    color: var(--primary) !important;
+    font-size: 14px !important;
+}
+
+/* Trigger input field */
+.datepicker-input-trigger {
+    background: transparent;
+    border: none;
+    font-family: var(--font-mono), monospace;
+    font-size: 11px;
+    color: var(--on-surface);
+    opacity: 0.7;
+    cursor: pointer;
+    outline: none;
+    width: 100%;
+    min-width: 120px;
+}
+
+.datepicker-input-trigger::placeholder {
+    color: var(--on-surface);
+    opacity: 0.5;
+}
+
+.datepicker-input-trigger:focus {
+    color: var(--primary);
+    opacity: 1;
+}

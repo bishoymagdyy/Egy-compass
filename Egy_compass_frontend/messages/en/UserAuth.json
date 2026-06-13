@@ -1,0 +1,111 @@
+{
+  "layout": {
+    "copyright": "© 2026 Egypt Compass. Curating the Nile's Eternal Legacy.",
+    "lat": "Lat: 29.9792° N"
+  },
+  "verify": {
+    "verifying_title": "Verifying Scroll...",
+    "verifying_desc": "Please wait while we authenticate your eternal records.",
+    "failed_title": "Verification Failed",
+    "failed_desc": "Invalid or expired token.",
+    "success_title": "Welcome to the Archives",
+    "success_desc": "Your email has been verified successfully. Redirecting you to the portal...",
+    "check_email_title": "Check Your Email",
+    "check_email_desc": "We have sent a verification link to your email address. Please check your inbox and click the link to verify your account.",
+    "go_to_login": "Go to Login",
+    "resend_btn": "Retry"
+  },
+  "login": {
+    "welcome": "Welcome Traveler",
+    "title": "Access Your Oasis",
+    "subtitle": "Sign in to continue your heritage journey.",
+    "email_label": "Email Address",
+    "email_placeholder": "explorer@egy-compass.com",
+    "password_label": "Password",
+    "password_placeholder": "••••••••",
+    "forgot_link": "Forgot?",
+    "keep_signed_in": "Keep me signed in",
+    "validating": "Validating...",
+    "submit": "Enter Your Oasis",
+    "or": "Or",
+    "google": "Continue with Google",
+    "new_user": "New to the collection?",
+    "create_account": "Create an account",
+    "resend_btn": "Resend Verification Email"
+  },
+  "register": {
+    "welcome": "Become an Explorer",
+    "title": "Begin Your Journey",
+    "subtitle": "Join Egy-Compass and unlock Egypts eternal legacy.",
+    "first_name": "First Name",
+    "first_name_placeholder": "Alexander",
+    "last_name": "Last Name",
+    "last_name_placeholder": "Vance",
+    "confirm_password": "Confirm Password",
+    "heritage_join": "Join the ",
+    "heritage_highlight": "Heritage Circle",
+    "heritage_desc": " — quarterly discoveries & conservation updates.",
+    "submit": "Start Exploring Egypt",
+    "already_user": "Already an explorer?",
+    "sign_in": "Sign in"
+  },
+  "forgot": {
+    "welcome": "Lost Your Way?",
+    "title": "Recover Oasis",
+    "subtitle": "Enter your email and we will send you a recovery scroll.",
+    "success_title": "Recovery scroll dispatched!",
+    "success_desc": "Please check your inbox.",
+    "expires": "Expires in 1 hour",
+    "submit": "Send Recovery Link",
+    "remembered": "Remembered your coordinates?"
+  },
+  "reset": {
+    "welcome": "Secure Identity",
+    "title": "Set New Password",
+    "subtitle": "Enter a strong new password to secure your account.",
+    "success_title": "Account Secured",
+    "success_desc": "Your password has been reset.",
+    "return_login": "Return to Login",
+    "new_password": "New Password",
+    "securing": "Securing...",
+    "submit": "Secure Account",
+    "remembered": "Remembered your password?"
+  },
+  "toasts": {
+    "register_success": "Account created! Please check your email to verify.",
+    "register_error": "Registration failed. Please try again.",
+    "login_success": "Welcome back, {name}!",
+    "login_error": "Invalid credentials. Please try again.",
+    "logout_success": "You have been logged out.",
+    "verify_success": "Email verified! You can now log in.",
+    "verify_error": "Verification failed. Token may be expired.",
+    "forgot_success": "Reset link sent. Please check your email.",
+    "forgot_error": "Failed to process request.",
+    "reset_success": "Password reset successfully. Please log in.",
+    "reset_error": "Invalid or expired recovery token.",
+    "resend_success": "Verification email sent!",
+    "resend_error": "Failed to resend email"
+  },
+  "validation": {
+    "firstName_min": "First name must be at least 2 characters",
+    "lastName_min": "Last name must be at least 2 characters",
+    "email_invalid": "Invalid email address",
+    "password_min": "Password must be at least 8 characters",
+    "password_number": "Must contain at least one number",
+    "password_symbol": "Must contain a special symbol",
+    "password_required": "Password is required",
+    "confirm_required": "Please confirm your password",
+    "passwords_mismatch": "Passwords do not match"
+  },
+  "backend_errors": {
+    "Email already taken": "This email is already in use.",
+    "Invalid Google account link": "This Google account is linked to another user.",
+    "Incorrect email or password": "The email or password you entered is incorrect.",
+    "Account is deactivated": "Your account has been deactivated.",
+    "Account is suspended": "Your account has been suspended by an administrator.",
+    "Invalid or expired refresh token": "Your session has expired. Please log in again.",
+    "Invalid or expired verification token": "This verification link is invalid or has expired.",
+    "Invalid or expired reset token": "This password reset link is invalid or has expired.",
+    "User not found": "We could not find an account associated with this email."
+  }
+}

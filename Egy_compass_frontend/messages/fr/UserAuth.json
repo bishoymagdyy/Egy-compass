@@ -1,0 +1,111 @@
+{
+  "layout": {
+    "copyright": "© 2026 Egypt Compass. Préservation de l'héritage éternel du Nil.",
+    "lat": "Lat: 29.9792° N"
+  },
+  "login": {
+    "welcome": "Bienvenue Voyageur",
+    "title": "Accédez à votre Oasis",
+    "subtitle": "Connectez-vous pour continuer votre voyage patrimonial.",
+    "email_label": "Adresse E-mail",
+    "email_placeholder": "explorer@egy-compass.com",
+    "password_label": "Mot de Passe",
+    "password_placeholder": "••••••••",
+    "forgot_link": "Oublié ?",
+    "keep_signed_in": "Rester connecté",
+    "validating": "Validation...",
+    "submit": "Entrer dans votre Oasis",
+    "or": "Ou",
+    "google": "Continuer avec Google",
+    "new_user": "Nouveau dans la collection ?",
+    "create_account": "Créer un compte",
+    "resend_btn": "Renvoyer l'e-mail de vérification"
+  },
+  "register": {
+    "welcome": "Devenez un Explorateur",
+    "title": "Commencez votre Voyage",
+    "subtitle": "Rejoignez Egy-Compass et débloquez l'héritage éternel de l'Égypte.",
+    "first_name": "Prénom",
+    "first_name_placeholder": "Alexandre",
+    "last_name": "Nom de famille",
+    "last_name_placeholder": "Vance",
+    "confirm_password": "Confirmer le mot de passe",
+    "heritage_join": "Rejoignez le ",
+    "heritage_highlight": "Cercle du Patrimoine",
+    "heritage_desc": " — découvertes trimestrielles et mises à jour de conservation.",
+    "submit": "Commencer à explorer l'Égypte",
+    "already_user": "Déjà un explorateur ?",
+    "sign_in": "Se connecter"
+  },
+  "forgot": {
+    "welcome": "Vous êtes perdu ?",
+    "title": "Récupérer l'Oasis",
+    "subtitle": "Entrez votre e-mail et nous vous enverrons un parchemin de récupération.",
+    "success_title": "Parchemin de récupération expédié !",
+    "success_desc": "Veuillez vérifier votre boîte de réception.",
+    "expires": "Expire dans 1 heure",
+    "submit": "Envoyer le lien de récupération",
+    "remembered": "Vous vous souvenez de vos coordonnées ?"
+  },
+  "reset": {
+    "welcome": "Identité Sécurisée",
+    "title": "Définir un Nouveau Mot de Passe",
+    "subtitle": "Entrez un nouveau mot de passe fort pour sécuriser votre compte.",
+    "success_title": "Compte Sécurisé",
+    "success_desc": "Votre mot de passe a été réinitialisé.",
+    "return_login": "Retour à la Connexion",
+    "new_password": "Nouveau Mot de Passe",
+    "securing": "Sécurisation...",
+    "submit": "Sécuriser le Compte",
+    "remembered": "Vous vous souvenez de votre mot de passe ?"
+  },
+  "toasts": {
+    "register_success": "Compte créé ! Veuillez vérifier votre e-mail pour l'activer.",
+    "register_error": "L'inscription a échoué. Veuillez réessayer.",
+    "login_success": "Bon retour, {name} !",
+    "login_error": "Identifiants invalides. Veuillez réessayer.",
+    "logout_success": "Vous avez été déconnecté.",
+    "verify_success": "E-mail vérifié ! Vous pouvez maintenant vous connecter.",
+    "verify_error": "Échec de la vérification. Le jeton a peut-être expiré.",
+    "forgot_success": "Lien de réinitialisation envoyé. Veuillez vérifier vos e-mails.",
+    "forgot_error": "Échec du traitement de la demande.",
+    "reset_success": "Mot de passe réinitialisé avec succès. Veuillez vous connecter.",
+    "reset_error": "Jeton de récupération invalide ou expiré.",
+    "resend_success": "E-mail de vérification envoyé !",
+    "resend_error": "Échec du renvoi de l'e-mail"
+  },
+  "validation": {
+    "firstName_min": "Le prénom doit contenir au moins 2 caractères",
+    "lastName_min": "Le nom doit contenir au moins 2 caractères",
+    "email_invalid": "Adresse e-mail invalide",
+    "password_min": "Le mot de passe doit contenir au moins 8 caractères",
+    "password_number": "Doit contenir au moins un chiffre",
+    "password_symbol": "Doit contenir un symbole spécial",
+    "password_required": "Le mot de passe est requis",
+    "confirm_required": "Veuillez confirmer votre mot de passe",
+    "passwords_mismatch": "Les mots de passe ne correspondent pas"
+  },
+  "backend_errors": {
+    "Email already taken": "Cet e-mail est déjà utilisé.",
+    "Invalid Google account link": "Ce compte Google est lié à un autre utilisateur.",
+    "Incorrect email or password": "L'e-mail ou le mot de passe que vous avez saisi est incorrect.",
+    "Account is deactivated": "Votre compte a été désactivé.",
+    "Account is suspended": "Votre compte a été suspendu par un administrateur.",
+    "Invalid or expired refresh token": "Votre session a expiré. Veuillez vous reconnecter.",
+    "Invalid or expired verification token": "Ce lien de vérification est invalide ou a expiré.",
+    "Invalid or expired reset token": "Ce lien de réinitialisation de mot de passe est invalide ou a expiré.",
+    "User not found": "Nous n'avons pas pu trouver de compte associé à cet e-mail."
+  },
+  "verify": {
+    "verifying_title": "Vérification du parchemin...",
+    "verifying_desc": "Veuillez patienter pendant que nous authentifions vos archives éternelles.",
+    "failed_title": "Échec de la vérification",
+    "failed_desc": "Jeton invalide ou expiré.",
+    "success_title": "Bienvenue dans les archives",
+    "success_desc": "Votre e-mail a été vérifié avec succès. Redirection vers le portail...",
+    "check_email_title": "Vérifiez votre e-mail",
+    "check_email_desc": "Nous avons envoyé un lien de vérification à votre adresse e-mail. Veuillez vérifier votre boîte de réception et cliquer sur le lien pour vérifier votre compte.",
+    "go_to_login": "Aller à la connexion",
+    "resend_btn": "Réessayer"
+  }
+}

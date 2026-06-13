@@ -1,0 +1,13 @@
+{
+  "not_found_title": "404 - Lost in the Sand",
+  "not_found_subtitle": "It seems the winds of time have buried this page. Let us guide you back to the oasis.",
+  "return_dashboard": "Return to Dashboard",
+  "cards": {
+    "last_known_title": "Last Visited",
+    "last_known_val": "Dashboard",
+    "relic_status_title": "Status",
+    "relic_status_val": "Page Missing",
+    "recovery_title": "Suggestion",
+    "recovery_val": "Check the URL or go back"
+  }
+}
